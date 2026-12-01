@@ -1,0 +1,14 @@
+{
+  "name": "xe-tang-hon-chien",
+  "version": "1.0.0",
+  "description": "Xe Tăng Hỗn Chiến — game bắn xe tăng online nhiều người",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}
